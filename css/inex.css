@@ -1,0 +1,323 @@
+@font-face {
+    font-family: 'exo';
+    src: url('../Fonts/Exo-VariableFont_wght.ttf');
+
+}
+
+@font-face {
+    font-family: 'Daysone';
+    src: url('../Fonts/Days_One/DaysOne-Regular.ttf');
+}
+@font-face {
+    font-family: 'inter';
+    src: url('../Fonts/inter/Inter-VariableFont_opsz\,wght.ttf');
+}
+.padd-10{
+        padding-top: 10%;
+
+}
+.paddbt-5{
+    padding-bottom: 5%;
+}
+
+.exo {
+    font-family: 'exo', sans-serif;
+
+}
+
+.Daysone {
+    font-family: 'Daysone', sans-serif;
+
+}
+.inter {
+    font-family: 'inter', sans-serif;
+
+}
+
+.main-color {
+color: #FF6900;
+}
+.secondmain-color {
+color: #4A5565;
+}
+
+.main-backcolor{
+    background-color: #E5550D;
+}
+
+
+html,
+body {
+    color: #000;
+    scroll-behavior: smooth;
+
+    font-family: 'inter', sans-serif;
+}
+.icon-utensils{
+    background-color:#FE4625;
+
+}
+.navbar .rightside{
+    width: 90%;
+}
+.navbar .leftside .img{
+    width: 15%;
+    border:solid #FFB86A 3px;
+    cursor: pointer;
+}
+.navbar .leftside button{
+   background-color: transparent;
+   border: none;
+   font-size: 20px;
+  
+
+}
+.navbar .leftside button i:hover{
+  color: #F54900;
+  transition: .3s ease-in-out;
+
+}
+.navbar .leftside button i{
+color: #4A5565;  
+
+}
+.navbar h1{
+    font-size: 20px;
+    font-weight: 800;
+}
+.navbar p{
+    font-size: 12.5px;
+    font-weight: 300;
+}
+.fa-utensils {
+    font-size: 25px;
+}
+.Header{
+    background-color: #FFFAEB;
+    min-height: 100vh;
+}
+.bigcard{
+    background-color: #FFFFFF;
+}
+.Header .review{
+    top:20px; left:20px;
+    background-color: #FFFFFF;
+    font-size: 15px;
+}
+.Header .review i{
+ color: #FDC700;
+}
+.Header .quickinstruction{
+    bottom: 10px; left: 40px;
+    background-color: #FFFFFF;
+    width: 80%;
+}
+.Header .quickinstruction p {
+    font-size: 15px;
+    font-weight: 600;
+   
+}
+.Header .quickinstruction .fa-clock {
+    font-size: 25px;
+color: #FF6900;   
+}
+.Header .quickinstruction .fa-fire-burner {
+    font-size: 25px;
+color: #FB2C36; 
+   
+}
+.Header .quickinstruction .fa-users {
+    font-size: 25px;
+color: #2B7FFF; 
+   
+}
+.Header .head .level {
+    font-size: 10px;
+    font-weight: 700;
+    color: #0A883E;
+    background-color: #DBFCE7;  
+}
+.Header .head .country {
+    font-size: 10px;
+    font-weight: 700;
+    color: #1447E6;
+    background-color: #DBEAFE;  
+}
+.Header .head h3 {
+    font-size: 35px;
+    font-weight: 700;
+    
+}
+.Header .head .recipe-desc  {
+    font-size: 20px;
+    
+}
+.Header .head .saveandshare button  {
+    background-color: #FFEDD4;
+    color: #F54900;
+    font-size: 16px;
+    font-weight: 900;
+    
+}
+.Header .head .saveandshare button:hover  {
+    background-color: #FFD6A7;
+    
+}
+.Header .nav-tabs .nav-link{
+      color: #4B5563;
+    background: transparent;
+
+    border: none;
+    border-bottom: 3px solid transparent;
+
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.Header .nav-tabs .nav-link.active{
+       color: #EA580C !important;
+    background: transparent !important;
+    border: none;
+    border-bottom: 3px solid #EA580C !important;
+    border-radius: 0;
+}
+.Header .nav-tabs .nav-link.active i{
+     color: #EA580C !important;
+
+}
+.Header .nav-tabs .nav-link:hover{
+        color: #EA580C;
+
+}
+.Header .nav-tabs .nav-link i{
+          color: #4B5563;
+
+}
+.card{
+    background-color: #FFF9EC;
+}
+.Header .nav-tabs .tab-content .number {
+    color: #FFFFFF;
+    background-color: #FF6900;
+    width: fit-content;
+    font-size: 10px;
+    font-weight: 600;
+}
+.Header .nav-tabs .tab-content span {
+    color: #424C5C;
+    font-size: 15px;
+    font-weight: 400;
+}
+.Header .nav-tabs .tab-content .instructions p {
+    color: #424C5C;
+    font-size: 15px;
+    font-weight: 500;
+}
+.Header .nav-tabs .tab-content .instructions .number {
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.Header .try-another-recipe-btn{
+    font-size: 15px;
+    font-weight: 900;
+
+}
+.Header .try-another-recipe-btn button{
+        background-image: linear-gradient(to left,#E80006 , #FF540C , #FF6700 );
+
+
+}
+.Header .try-another-recipe-btn button:hover{
+        background-image: linear-gradient(to left,#EA0C00 60% , #F23F00    );
+        transform: scale(1.1);
+        transition: .5s ease-in-out;
+
+
+}
+.Header .nutritioncard{
+    background-color: #F9FAFB;
+}
+.Header .nutritioncard .fire{
+    background-color: #FFEDD4;
+    color: #F54900;
+    padding: 5px;
+}
+.Header .nutritioncard .dumbbell{
+    background-color: #DBEAFE;
+    color: #155DFC;
+    padding: 5px;
+}
+.Header .nutritioncard .wheat-awn{
+    background-color: #FEF9C2;
+    color: #D08700;
+    padding: 5px;
+}
+.Header .nutritioncard .droplet{
+    background-color: #FFE2E2;
+    color: #E7000B;
+    padding: 5px;
+}
+.Header .nutritioncard .seedling{
+    background-color: #DBFCE7;
+    color: #00A63E;
+    padding: 5px;
+}
+.Header .nutritioncard .cube{
+    background-color: #FCE7F3;
+    color: #E60076;
+    padding: 5px;
+}
+.Header .nutritioncard p{
+   font-size: 15px;
+   font-weight:700;
+
+}
+.Header .nutritioncard .measurenutrition{
+   font-size: 20px;
+color: #000;
+}
+.Header .Chefs-Tips .card{
+  background-color: #FFB900;
+padding-top:70px ;
+}
+.Header .Chefs-Tips .innercard{
+  background-color: #FFFBEB;
+  top:-1px; left:5px;
+  
+}
+.Header .Chefs-Tips i{
+  color:#E17100;
+  
+}
+
+.head  .innercard{
+  background-color: #FEF2F2;
+  z-index: 100;
+}
+.head .warning .warn{
+    font-size: 20px;
+    font-weight: 600;
+    color: #9F0712;
+}
+.head .warning .warndesc{
+    font-size: 15px;
+    color: #E9101A;
+}
+.head .warning i {
+    color: #FB2C36;
+}
+.head .shadow{
+    background-color: #E9101A;
+    padding: 40px;
+    top: 170px;left:-5px;
+    
+
+}
+
+
+

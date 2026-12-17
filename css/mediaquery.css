@@ -1,0 +1,7 @@
+@media screen and  (max-width:992px) {
+    html, body{
+    }
+    .navbar .rightside{
+    width: 100%;
+}
+}

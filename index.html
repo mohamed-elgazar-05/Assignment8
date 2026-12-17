@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+        <link rel="icon" type="image/png" href="./img/favicon.png">
+
+     <link rel="Stylesheet" href="./css/all.min.css">
+     <link rel="Stylesheet" href="./css/bootstrap.min.css">
+    <link rel="Stylesheet" href="./css/inex.css">
+    <link rel="Stylesheet" href="./css/mediaquery.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-white ">
+  <div class="container-fluid">
+<div class=" w-100 d-lg-flex justify-content-between align-items-center">
+    <div class=" rightside d-flex flex-row   gap-3 px-2 py-2">
+                <div class="icon-utensils p-3 rounded-circle"><i class="fa-solid fa-utensils text-white "></i></div>
+                <div class="d-flex flex-column align-items-baseline gap-1">
+                    <h1 class=" m-0   "> What's For Dinner</h1>
+                <p class="secondmain-color">Your daily meal inspiration</p>
+                </div>
+            </div>
+   
+    <div class="w-25 leftside collapse navbar-collapse d-flex flex-row  gap-3 " id="navbarTogglerDemo02">
+     <button class="text-gray-600 hover:text-orange-600 transition cursor-pointer">
+              <i class="fa-solid fa-bookmark text-base md:text-xl"></i>
+            </button>
+            <button class="text-gray-600 hover:text-orange-600 transition cursor-pointer">
+              <i class="fa-solid fa-clock-rotate-left text-base md:text-xl"></i>
+            </button>
+            <button class="text-gray-600 hover:text-orange-600 transition cursor-pointer">
+              <i class="fa-solid fa-gear text-base md:text-xl"></i>
+            </button>
+           <div class="img rounded-circle">
+             <img
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg"
+              alt="Profile"
+              class="w-100  rounded-circle border-2 "
+            />  
+           </div>
+      
+    </div>
+</div>
+                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+</nav>
+<header class="Header" id="myrow">
+<div class=" container-fluid  p-4 ">
+    <div id="DifferentRecipes" class=" row bigcard rounded-5">
+        <div class="col-lg-5">
+            <div class="img w-100 position-relative ">
+                <img class="w-100 rounded-start-5 min-vh-100" src="./img/photo-1574071318508-1cdbab80d002.avif" alt="">
+<div class="position-absolute review rounded-end-5 rounded-start-5 p-2">
+    <i class="fa-solid fa-star"></i>
+    <span>4.9</span>
+    <span class="secondmain-color">(512 reviews)</span>
+</div>
+<div class="position-absolute  quickinstruction p-3 rounded-4 ">
+    <div class="container d-flex flex-row align-items-center gap-4 justify-content-evenly">
+        <div class="d-flex flex-column align-items-center ">
+        <i class="fa-solid fa-clock"></i>
+        <p class="secondmain-color">Prep Time</p>
+        <p>90 min</p>
+    </div>
+    <div class="d-flex flex-column align-items-center ">
+        <i class="fa-solid fa-fire-burner"></i>
+        <p class="secondmain-color">Cook Time</p>
+        <p>12 min</p>
+    </div>
+    <div class="d-flex flex-column align-items-center ">
+        
+        <i class="fa-solid fa-users"></i>
+        <p class="secondmain-color">Serving</p>
+        <p class="">2 people</p>
+    </div>
+    </div>
+</div>
+            </div>
+        </div>
+        <div id="" class="col-lg-7  overflow-y-scroll vh-100"> 
+<div class="container py-4">
+    <div class="head position-relative d-flex flex-column align-items-baseline gap-4 pb-3">
+        <div class="d-flex flex-row align-items-baseline gap-3">
+            <span class="level rounded-4 py-1 px-2">Intermediate</span>
+        <span class="country rounded-4 py-1 px-2">Italian</span>
+    </div>
+  <div class="w-100 d-lg-flex flex-row justify-content-between ">
+   <div class="">
+       <h3 class="recipe-name">Margherita Pizza</h3>
+    <p class="recipe-desc secondmain-color">Classic Italian pizza with fresh mozzarella and basil</p>
+   </div>
+    <div class="saveandshare d-flex align-items-center gap-3">
+<button class="bookmark rounded-4 border-0 p-3">        <i class="fa-solid fa-bookmark"></i></button>  
+<button class="sharnodes rounded-4 border-0 p-3">      <i class="fa-solid fa-share-nodes"></i></button>   
+ </div>
+  </div>
+  <div class="position-absolute shadow w-75 rounded-4"></div>
+        <div class="innercard warning  rounded-4 w-100 px-4 py-3 d-flex align-items-center gap-3">
+<div class=""><i class="fa-solid fa-triangle-exclamation"></i></div>
+<div class=" d-flex flex-column align-items-baseline">
+    <p class="warn m-0">Extended Preparation Time</p>
+    <p class="warndesc m-0">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+
+</div>        
+     </div>
+
+
+</div>
+<div class="">
+     <div class="nav-tabs vh-100  ">
+                 <ul class="nav nav-pills mb-3  d-flex justify-content-evenly" id="pills-tab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#Ingredients" type="button" role="tab" aria-controls="Ingredients" aria-selected="true">
+ <i class="fa-solid fa-list-check mx-2"></i>
+        Ingredients
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#Instructions" type="button" role="tab" aria-controls="Instructions" aria-selected="false">
+                    <i class="fa-solid fa-book-open mx-2"></i>
+
+        Instructions
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#Nutrition" type="button" role="tab" aria-controls="Nutrition" aria-selected="false">
+                     <i class="fa-solid fa-chart-pie mx-2"></i>
+
+        Nutrition
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#Chefs-Tips" type="button" role="tab" aria-controls="Chefs-Tips" aria-selected="false">
+         <i class="fa-solid fa-lightbulb mx-2"></i>
+              Chef's Tips
+    </button>
+  </li>
+  
+  
+</ul>
+<div class="tab-content" id="pills-tabContent">
+  <div class="tab-pane border-0 fade show active ingredients overflow-y-scroll  card rounded-4 " id="Ingredients" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+     <ul class="py-2 d-flex flex-column align-items-baseline gap-3">
+        <li class="list-unstyled d-flex align-items-center gap-3">
+<div class="number rounded-circle p-2">1</div>
+<span>300g pizza dough</span>
+        </li>
+        <li class="list-unstyled d-flex align-items-center gap-3">
+<div class="number rounded-circle p-2">2</div>
+<span>200g crushed tomatoes</span>
+        </li>
+        <li class="list-unstyled d-flex align-items-center gap-3">
+<div class="number rounded-circle p-2">3</div>
+<span>250g fresh mozzarella</span>
+        </li>
+        <li class="list-unstyled d-flex align-items-center gap-3">
+<div class="number rounded-circle p-2">4</div>
+<span>Fresh basil leaves</span>
+        </li>
+        <li class="list-unstyled d-flex align-items-center gap-3">
+<div class="number rounded-circle p-2">5</div>
+<span>2 tablespoons olive oil</span>
+        </li>
+        <li class="list-unstyled d-flex align-items-center gap-3">
+<div class="number rounded-circle p-2">6</div>
+<span>2 cloves garlic, minced</span>
+        </li>
+        <li class="list-unstyled d-flex align-items-center gap-3">
+<div class="number rounded-circle p-2">7</div>
+<span>Salt and pepper to taste</span>
+        </li>
+        <li class="list-unstyled d-flex align-items-center gap-3">
+<div class="number rounded-circle p-2">8</div>
+<span>Parmesan cheese for topping</span>
+        </li>
+     </ul>
+  </div>
+  <div class="tab-pane border-0 fade instructions overflow-y-scroll  rounded-4" id="Instructions" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+     <div class="container py-2 d-flex flex-column align-items-baseline gap-3  ">
+        <div class=" d-flex align-items-center gap-3">
+<div class="number rounded-4  ">1</div>
+<p>Let pizza dough come to room temperature and rest for 1 hour.</p>
+        </div>
+        <div class=" d-flex align-items-center gap-3">
+<div class="number rounded-4  ">2</div>
+<p>Preheat oven to maximum temperature (usually 250°C/480°F).</p>
+        </div>
+        <div class=" d-flex align-items-center gap-3">
+<div class="number rounded-4  ">3</div>
+<p>Mix crushed tomatoes with olive oil, garlic, salt, and pepper for the sauce.</p>
+        </div>
+        <div class=" d-flex align-items-center gap-3">
+<div class="number rounded-4  ">4</div>
+<p>Roll out dough on a floured surface to desired thickness.</p>
+        </div>
+        <div class=" d-flex align-items-center gap-3">
+<div class="number rounded-4  ">5</div>
+<p>Spread tomato sauce, add torn mozzarella pieces, and drizzle with olive oil.</p>
+        </div>
+        <div class=" d-flex align-items-center gap-3">
+<div class="number rounded-4  ">6</div>
+<p>Bake for 10-12 minutes until crust is golden. Top with fresh basil and parmesan.</p>
+        </div>
+     </div>
+  </div>
+  <div class="tab-pane fade nutrition" id="Nutrition" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+     <div class="row gy-2">
+        <div class="col-lg-6 ">
+            <div class=" nutritioncard rounded-4 d-flex justify-content-between align-items-center py-2 pt-3 px-3">
+        <div class=" d-flex  gap-3 align-items-center ">
+<div class="fire  rounded-3 p-2 m-auto">            <i class=" fa-solid fa-fire"></i></div>
+            <p class="title secondmain-color">Calories</p>
+        </div>
+        <p class="measurenutrition "> 580 kcal</p>
+     </div>
+        </div>
+        <div class="col-lg-6 ">
+            <div class=" nutritioncard rounded-4 d-flex justify-content-between align-items-center py-2 pt-3 px-3">
+        <div class=" d-flex  gap-3 align-items-center ">
+<div class="dumbbell  rounded-3 p-2 m-auto">            <i class=" fa-solid fa-dumbbell"></i></div>
+            <p class="title secondmain-color">Protein</p>
+        </div>
+        <p class="measurenutrition "> 28g</p>
+     </div>
+        </div>
+        <div class="col-lg-6 ">
+            <div class=" nutritioncard rounded-4 d-flex justify-content-between align-items-center py-2 pt-3 px-3">
+        <div class=" d-flex  gap-3 align-items-center ">
+<div class="wheat-awn  rounded-3 p-2 m-auto">            <i class=" fa-solid fa-wheat-awn"></i></div>
+            <p class="title secondmain-color">Carbohydrates</p>
+        </div>
+        <p class="measurenutrition "> 62g </p>
+     </div>
+        </div>
+        <div class="col-lg-6 ">
+            <div class=" nutritioncard rounded-4 d-flex justify-content-between align-items-center py-2 pt-3 px-3">
+        <div class=" d-flex  gap-3 align-items-center ">
+<div class="droplet  rounded-3 p-2 m-auto">            <i class=" fa-solid fa-droplet"></i></div>
+            <p class="title secondmain-color">Fat</p>
+        </div>
+        <p class="measurenutrition "> 18g </p>
+     </div>
+        </div>
+        <div class="col-lg-6 ">
+            <div class=" nutritioncard rounded-4 d-flex justify-content-between align-items-center py-2 pt-3 px-3">
+        <div class=" d-flex  gap-3 align-items-center ">
+<div class="seedling  rounded-3 p-2 m-auto">            <i class=" fa-solid fa-seedling"></i></div>
+            <p class="title secondmain-color">Fiber</p>
+        </div>
+        <p class="measurenutrition "> 3g </p>
+     </div>
+        </div>
+        <div class="col-lg-6  ">
+            <div class=" nutritioncard rounded-4 d-flex justify-content-between align-items-center py-2 pt-3 px-3">
+        <div class=" d-flex  gap-3 align-items-center ">
+<div class="cube  rounded-3 p-2 m-auto">            <i class=" fa-solid fa-cube"></i></div>
+            <p class="title secondmain-color">Sodium</p>
+        </div>
+        <p class="measurenutrition "> 680mg </p>
+     </div>
+        </div>
+     </div>
+  </div>
+  <div class="tab-pane fade Chefs-Tips" id="Chefs-Tips" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+   <div class="row gy-3">
+    <div class="col-12">
+          <div class="card position-relative rounded-4 w-100 px-2   ">
+        <div class="innercard position-absolute rounded-4 w-100 px-4 py-3 d-flex align-items-baseline gap-3">
+<div class=""><i class="fa-solid fa-check-circle"></i></div>
+<p class="secondmain-color">Use room temperature eggs for a smoother sauce consistency</p>
+        </div>
+     </div>
+   
+    
+   
+    </div>
+    <div class="col-12">
+          <div class="card position-relative rounded-4 w-100 px-2   ">
+        <div class="innercard position-absolute rounded-4 w-100 px-4 py-3 d-flex align-items-baseline gap-3">
+<div class=""><i class="fa-solid fa-check-circle"></i></div>
+<p class="secondmain-color">Don't overload with toppings - less is more</p>
+        </div>
+     </div>
+    </div>
+    <div class="col-12">
+         <div class="card position-relative rounded-4 w-100 px-2   ">
+        <div class="innercard position-absolute rounded-4 w-100 px-4 py-3 d-flex align-items-baseline gap-3">
+<div class=""><i class="fa-solid fa-check-circle"></i></div>
+<p class="secondmain-color">Add basil after baking to keep it fresh</p>
+        </div>
+     </div>
+    </div>
+    <div class="col-12">
+          <div class="card position-relative rounded-4 w-100 px-2   ">
+        <div class="innercard position-absolute rounded-4 w-100 px-4 py-3 d-flex align-items-baseline gap-3">
+<div class=""><i class="fa-solid fa-check-circle"></i></div>
+<p class="secondmain-color">Let dough rest properly for best texture</p>
+        </div>
+     </div>
+    </div>
+   </div>
+  </div>
+ 
+</div>
+                </div>
+</div>
+<div class="try-another-recipe-btn ">
+    <button class="py-2 text-white px-3 border-0 rounded-3 m-3" onclick="TryAnotherRecipe()"><i class="fa-solid fa-rotate mx-1 "></i>Try Another Recipe</button>
+</div>
+</div>
+        </div>
+    </div>
+</div>
+</header>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+        <script src="./js/index.js"></script>
+</body>
+</html>
